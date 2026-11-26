@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">MorisTrails</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_home">Accueil</string>
+    <string name="nav_explore">Explorer</string>
+    <string name="nav_map">Carte</string>
+    <string name="nav_favorites">Favoris</string>
+    <string name="nav_profile">Profil</string>
+
+    <!-- Settings screen -->
+    <string name="settings_title">Paramètres</string>
+    <string name="settings_theme">Thème</string>
+    <string name="settings_theme_system">Système par défaut</string>
+    <string name="settings_theme_light">Clair</string>
+    <string name="settings_theme_dark">Sombre</string>
+    <string name="settings_language">Langue</string>
+    <string name="settings_language_system">Système par défaut</string>
+    <string name="settings_language_en">Anglais</string>
+    <string name="settings_language_fr">Français</string>
+    <string name="settings_units">Unités de distance</string>
+    <string name="settings_units_km">Kilomètres</string>
+    <string name="settings_units_mi">Miles</string>
+    <string name="settings_notifications">Notifications</string>
+    <string name="settings_notifications_subtitle">Mises à jour des sentiers, alertes et rappels</string>
+    <string name="settings_location">Localisation pendant la randonnée</string>
+    <string name="settings_location_subtitle">Nécessaire pour le suivi GPS en direct</string>
+    <string name="settings_sign_out">Se déconnecter</string>
+</resources>

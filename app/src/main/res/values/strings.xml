@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">MorisTrails</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_explore">Explore</string>
+    <string name="nav_map">Map</string>
+    <string name="nav_favorites">Favorites</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Settings screen -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_theme_system">System default</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_language_system">System default</string>
+    <string name="settings_language_en">English</string>
+    <string name="settings_language_fr">Français</string>
+    <string name="settings_units">Distance units</string>
+    <string name="settings_units_km">Kilometers</string>
+    <string name="settings_units_mi">Miles</string>
+    <string name="settings_notifications">Notifications</string>
+    <string name="settings_notifications_subtitle">Trail updates, hazard alerts and reminders</string>
+    <string name="settings_location">Location while hiking</string>
+    <string name="settings_location_subtitle">Required for live GPS hike tracking</string>
+    <string name="settings_sign_out">Sign out</string>
+</resources>
