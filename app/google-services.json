@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "945238207194",
+    "project_id": "moristrails",
+    "storage_bucket": "moristrails.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:945238207194:android:42960f6a37194b680cd3e3",
+        "android_client_info": {
+          "package_name": "mu.moristrails.debug"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "945238207194-49g3pvsmnesvk1286nrnevvcjnvkoaci.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "mu.moristrails.debug",
+            "certificate_hash": "63132d869f6594e2f37113caf3107f7945fa01d0"
+          }
+        },
+        {
+          "client_id": "945238207194-c991fmv5h4m2cc98ga61j374geeq64a5.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBGPoaDATRi1eqJ_sN40RVzcWts1ayUFVk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "945238207194-c991fmv5h4m2cc98ga61j374geeq64a5.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
